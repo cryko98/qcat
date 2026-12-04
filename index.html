@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quantum Cat ($QCAT) | Alive, Dead & Pumping on Solana</title>
+  <meta name="description" content="Quantum Cat ($QCAT) is the cat that refused to collapse. Born from the box, fused with starlight, now living on Solana. Fair launched on pump.fun." />
+  <meta name="theme-color" content="#030616" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Quantum Cat ($QCAT)" />
+  <meta property="og:description" content="Pumped and not pumped, until you look. The cat that refused to collapse, now on Solana." />
+  <meta property="og:image" content="assets/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Quantum Cat ($QCAT)" />
+  <meta name="twitter:description" content="Pumped and not pumped, until you look. Fair launched on pump.fun." />
+  <meta name="twitter:image" content="assets/og.jpg" />
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Unbounded:wght@500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="nebula" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <a href="#top" class="nav__brand">
+      <img src="assets/icon-192.png" alt="" width="40" height="40" />
+      <span>Quantum Cat</span>
+    </a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#story">Story</a>
+      <a href="#box">The Box</a>
+      <a href="#tokenomics">Tokenomics</a>
+      <a href="#buy">How to Buy</a>
+      <a href="#states">Roadmap</a>
+    </nav>
+    <a class="btn btn--small js-buy" href="https://pump.fun" target="_blank" rel="noopener">Buy $QCAT</a>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__text">
+        <p class="eyebrow"><span class="dot"></span> Live on Solana · Launched on pump.fun</p>
+        <h1 class="glitch" data-text="QUANTUM CAT">QUANTUM CAT</h1>
+        <p class="ticker">$QCAT</p>
+        <p class="hero__lead">
+          Alive and dead. Pumped and not pumped.<br />
+          <strong>Until you look.</strong>
+        </p>
+        <div class="hero__cta">
+          <a class="btn js-buy" href="https://pump.fun" target="_blank" rel="noopener">Buy on pump.fun</a>
+          <a class="btn btn--ghost" href="#story">Read the legend</a>
+        </div>
+      </div>
+
+      <div class="hero__art" id="heroArt">
+        <div class="halo"></div>
+        <svg class="orbits" viewBox="-200 -200 400 400" aria-hidden="true">
+          <defs>
+            <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur stdDeviation="3" result="b" />
+              <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+            </filter>
+          </defs>
+          <g filter="url(#glow)">
+            <g transform="rotate(0)">
+              <ellipse rx="190" ry="62" class="orbit" />
+              <circle r="6" class="electron"><animateMotion dur="5s" repeatCount="indefinite" path="M190,0 A190,62 0 1,1 -190,0 A190,62 0 1,1 190,0" /></circle>
+            </g>
+            <g transform="rotate(60)">
+              <ellipse rx="190" ry="62" class="orbit" />
+              <circle r="6" class="electron"><animateMotion dur="6.5s" repeatCount="indefinite" path="M-190,0 A190,62 0 1,1 190,0 A190,62 0 1,1 -190,0" /></circle>
+            </g>
+            <g transform="rotate(120)">
+              <ellipse rx="190" ry="62" class="orbit" />
+              <circle r="6" class="electron"><animateMotion dur="4.2s" repeatCount="indefinite" path="M190,0 A190,62 0 1,1 -190,0 A190,62 0 1,1 190,0" /></circle>
+            </g>
+          </g>
+        </svg>
+        <img class="hero__cat" src="assets/qcat.jpg" alt="Quantum Cat, a glowing blue cosmic kitten with atomic orbits around its head" width="900" height="900" />
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>$QCAT</span><i>✦</i><span>Alive &amp; dead</span><i>✦</i><span>Pumped &amp; not pumped</span><i>✦</i><span>Observe the cat</span><i>✦</i><span>Solana</span><i>✦</i><span>pump.fun</span><i>✦</i><span>Superposition is a lifestyle</span><i>✦</i>
+        <span>$QCAT</span><i>✦</i><span>Alive &amp; dead</span><i>✦</i><span>Pumped &amp; not pumped</span><i>✦</i><span>Observe the cat</span><i>✦</i><span>Solana</span><i>✦</i><span>pump.fun</span><i>✦</i><span>Superposition is a lifestyle</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ============ STORY ============ -->
+    <section class="section" id="story">
+      <div class="section__head reveal">
+        <p class="eyebrow">The Legend</p>
+        <h2>The cat that refused to collapse</h2>
+        <p class="section__sub">Every physicist knows the experiment. Nobody ever asked the cat how it went.</p>
+      </div>
+
+      <ol class="story">
+        <li class="chapter reveal">
+          <span class="chapter__num">01</span>
+          <div class="chapter__body">
+            <h3>The Box</h3>
+            <p>A cat, a sealed box, a vial and a question nobody could answer: <em>alive or dead?</em> Scientists argued about it for a hundred years. Then one night someone at the Institute for Very Serious Physics finally lifted the lid.</p>
+            <p>The box wasn't empty. It was <em>full of everything</em>. A soft blue glow, a scattering of stars and three rings of light spinning where a small kitten had been napping.</p>
+          </div>
+        </li>
+        <li class="chapter reveal">
+          <span class="chapter__num">02</span>
+          <div class="chapter__body">
+            <h3>The Collapse That Never Came</h3>
+            <p>The cat hadn't died, and it hadn't exactly lived either. It had simply <strong>refused to choose</strong>. It stayed in superposition so long that it forgot how to collapse.</p>
+            <p>Its fur turned to starlight and its whiskers became field lines. Between its ears a tiny sun ignited, a glowing nucleus with three electrons orbiting its head. That was the birth of Quantum Cat: everywhere at once, and impossible to pin down.</p>
+          </div>
+        </li>
+        <li class="chapter reveal">
+          <span class="chapter__num">03</span>
+          <div class="chapter__body">
+            <h3>The Drift</h3>
+            <p>For eons it tunneled through the cosmos. It napped inside nebulas, chased comets like laser pointers and got entangled with every star it brushed past.</p>
+            <p>A cat that exists in every possible state can have anything it wants. It still wanted the one thing every cat wants: <strong>to be looked at.</strong></p>
+          </div>
+        </li>
+        <li class="chapter reveal">
+          <span class="chapter__num">04</span>
+          <div class="chapter__body">
+            <h3>The Landing</h3>
+            <p>So it went looking for a home fast enough to keep up. Slow chains were no good, because by the time a transaction confirmed the cat had already visited three other galaxies.</p>
+            <p>Then it felt the hum of <strong>Solana</strong>, where a new block lands faster than you can blink. It tunneled straight in, curled up on a bonding curve on <strong>pump.fun</strong> and became <strong>$QCAT</strong>. There was no presale and no backroom deal, just a fair launch and a cat waiting for enough eyes to see it.</p>
+          </div>
+        </li>
+      </ol>
+
+      <blockquote class="epilogue reveal">
+        Every holder is an observer. Every observer is entangled.<br />
+        <span>The more of us look, the brighter it glows.</span>
+      </blockquote>
+    </section>
+
+    <!-- ============ THE BOX ============ -->
+    <section class="section" id="box">
+      <div class="boxgame reveal">
+        <div class="boxgame__text">
+          <p class="eyebrow">Interactive experiment</p>
+          <h2>Schrödinger's Chart</h2>
+          <p>Until somebody looks, $QCAT is pumping <em>and</em> not pumping at the same time. Open the box to collapse the wave function and find out which state you got.</p>
+          <button class="btn" id="observeBtn" type="button">Open the box</button>
+          <p class="boxgame__count">Wave functions collapsed: <span id="obsCount">0</span></p>
+        </div>
+        <div class="boxgame__stage">
+          <div class="qbox" id="qbox">
+            <div class="qbox__lid"></div>
+            <div class="qbox__body">
+              <span class="qbox__q">?</span>
+            </div>
+          </div>
+          <div class="result" id="result" aria-live="polite">
+            <span class="result__label">State</span>
+            <span class="result__value" id="resultValue">SUPERPOSITION</span>
+            <span class="result__desc" id="resultDesc">The cat is everything at once. Go on, take a look.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TOKENOMICS ============ -->
+    <section class="section" id="tokenomics">
+      <div class="section__head reveal">
+        <p class="eyebrow">Tokenomics</p>
+        <h2>Simple particles, no hidden variables</h2>
+      </div>
+      <div class="grid4">
+        <article class="card reveal">
+          <span class="card__label">Total supply</span>
+          <span class="card__value">1 Billion</span>
+          <span class="card__note">1,000,000,000 $QCAT</span>
+        </article>
+        <article class="card reveal">
+          <span class="card__label">Network</span>
+          <span class="card__value">Solana</span>
+          <span class="card__note">Fast enough for a quantum cat</span>
+        </article>
+        <article class="card reveal">
+          <span class="card__label">Tax</span>
+          <span class="card__value">0 / 0</span>
+          <span class="card__note">No buy tax, no sell tax</span>
+        </article>
+        <article class="card reveal">
+          <span class="card__label">Launch</span>
+          <span class="card__value">Fair</span>
+          <span class="card__note">pump.fun bonding curve, no presale</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ HOW TO BUY ============ -->
+    <section class="section" id="buy">
+      <div class="section__head reveal">
+        <p class="eyebrow">How to buy</p>
+        <h2>Become an observer in 4 steps</h2>
+      </div>
+      <ol class="steps">
+        <li class="step reveal">
+          <span class="step__num">1</span>
+          <h3>Get a wallet</h3>
+          <p>Download Phantom or Solflare from the official site or your app store and set up a Solana wallet.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step__num">2</span>
+          <h3>Load up on SOL</h3>
+          <p>Buy SOL on an exchange or inside your wallet, then make sure it lands in your wallet address.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step__num">3</span>
+          <h3>Head to pump.fun</h3>
+          <p>Open pump.fun, connect your wallet and search for <strong>Quantum Cat</strong> or <strong>$QCAT</strong>.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step__num">4</span>
+          <h3>Swap &amp; observe</h3>
+          <p>Choose how much SOL to swap, confirm the transaction and welcome to the superposition.</p>
+        </li>
+      </ol>
+      <div class="center reveal">
+        <a class="btn js-buy" href="https://pump.fun" target="_blank" rel="noopener">Buy $QCAT on pump.fun</a>
+      </div>
+    </section>
+
+    <!-- ============ ROADMAP ============ -->
+    <section class="section" id="states">
+      <div class="section__head reveal">
+        <p class="eyebrow">Roadmap</p>
+        <h2>Quantum states</h2>
+        <p class="section__sub">Probabilities, not promises. The cat does what the cat wants.</p>
+      </div>
+      <div class="states">
+        <article class="state reveal">
+          <span class="state__sym">|ψ⟩</span>
+          <h3>Superposition</h3>
+          <ul>
+            <li>Fair launch on pump.fun</li>
+            <li>Website goes live</li>
+            <li>The first observers arrive</li>
+          </ul>
+        </article>
+        <article class="state reveal">
+          <span class="state__sym">⊗</span>
+          <h3>Entanglement</h3>
+          <ul>
+            <li>Complete the bonding curve</li>
+            <li>Liquidity migrates to the DEX</li>
+            <li>Meme reactor at full power</li>
+          </ul>
+        </article>
+        <article class="state reveal">
+          <span class="state__sym">⇝</span>
+          <h3>Tunneling</h3>
+          <ul>
+            <li>Show up on the big trackers</li>
+            <li>Community-made lore &amp; art</li>
+            <li>Cat sightings across the timeline</li>
+          </ul>
+        </article>
+        <article class="state reveal">
+          <span class="state__sym">✺</span>
+          <h3>Singularity</h3>
+          <ul>
+            <li>Enough eyes on the cat</li>
+            <li>The wave function finally collapses</li>
+            <li>Final form: unknown</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ FINAL CTA ============ -->
+    <section class="section final reveal">
+      <img src="assets/icon-192.png" alt="" width="120" height="120" class="final__img" />
+      <h2>The cat is waiting to be observed.</h2>
+      <a class="btn js-buy" href="https://pump.fun" target="_blank" rel="noopener">Buy $QCAT</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__brand">
+      <img src="assets/favicon-32.png" alt="" width="28" height="28" />
+      <span>Quantum Cat · $QCAT</span>
+    </div>
+    <p class="footer__legal">
+      $QCAT is a memecoin made for fun. It has no intrinsic value, no team promises and no expectation of financial return. Crypto is highly volatile, so never spend more than you can afford to lose and always do your own research.
+    </p>
+    <p class="footer__copy">© 2026 Quantum Cat. Both here and not here.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
